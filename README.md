@@ -1,13 +1,13 @@
-> **Continuación mantenida.** Repositorio de continuación de [davidgf/serverless-plugin-canary-deployments](https://github.com/davidgf/serverless-plugin-canary-deployments). El paquete original sigue siendo [serverless-plugin-canary-deployments](https://www.npmjs.com/package/serverless-plugin-canary-deployments) en npm; no se ha renombrado ni se ha cambiado el scope, así que los imports siguen funcionando igual.
-> Existe otro fork mantenido bajo `@flagsmith/serverless-plugin-canary-deployments`; este conserva el nombre original del paquete.
-> Incidencias y PRs: solo en este tracker.
+> **Maintained continuation.** Continuation repository of [davidgf/serverless-plugin-canary-deployments](https://github.com/davidgf/serverless-plugin-canary-deployments). The original package remains [serverless-plugin-canary-deployments](https://www.npmjs.com/package/serverless-plugin-canary-deployments) on npm (~42k weekly downloads); it has not been renamed or scoped, so existing imports continue to work identically.
+> Another maintained fork exists under `@flagsmith/serverless-plugin-canary-deployments`; this repository preserves the original package name.
+> Issues and PRs: this tracker only.
 
 [![npm weekly downloads](https://img.shields.io/npm/dw/serverless-plugin-canary-deployments.svg)](https://www.npmjs.com/package/serverless-plugin-canary-deployments)
 [![npm version](https://badge.fury.io/js/serverless-plugin-canary-deployments.svg)](https://badge.fury.io/js/serverless-plugin-canary-deployments)
 
-## Estado del mantenimiento
+## Maintenance Status
 
-Este repositorio mantiene activamente la compatibilidad con **Serverless Framework v4** y el soporte para las integraciones existentes con AWS Lambda y AWS CodeDeploy. Las incidencias, reportes de errores y propuestas de mejora se atienden en el [tracker de issues de este repositorio](https://github.com/jonny92384543/serverless-plugin-canary-deployments/issues). Consulta [MAINTENANCE.md](./MAINTENANCE.md) para ver el detalle de alcance y versión publicada.
+This repository continues maintenance for **Serverless Framework v4** compatibility (currently unverified, no code changes yet) and existing AWS Lambda + AWS CodeDeploy integrations. Issues, bug reports, and pull requests are handled in [this repository's issue tracker](https://github.com/jonny92384543/serverless-plugin-canary-deployments/issues). See [MAINTENANCE.md](./MAINTENANCE.md) for support scope and published npm version details.
 
 ---
 
