@@ -1,6 +1,8 @@
-> **Aviso de mantenimiento:** Este repositorio es una continuación mantenida del proyecto original [`davidgf/serverless-plugin-canary-deployments`](https://github.com/davidgf/serverless-plugin-canary-deployments) para el paquete npm [`serverless-plugin-canary-deployments`](https://www.npmjs.com/package/serverless-plugin-canary-deployments).
+> **Continuación mantenida.** Repositorio de continuación de [davidgf/serverless-plugin-canary-deployments](https://github.com/davidgf/serverless-plugin-canary-deployments). El paquete original sigue siendo [serverless-plugin-canary-deployments](https://www.npmjs.com/package/serverless-plugin-canary-deployments) en npm; no se ha renombrado ni se ha cambiado el scope, así que los imports siguen funcionando igual.
+> Existe otro fork mantenido bajo `@flagsmith/serverless-plugin-canary-deployments`; este conserva el nombre original del paquete.
+> Incidencias y PRs: solo en este tracker.
 
-[![npm downloads](https://img.shields.io/npm/dw/serverless-plugin-canary-deployments.svg)](https://www.npmjs.com/package/serverless-plugin-canary-deployments)
+[![npm weekly downloads](https://img.shields.io/npm/dw/serverless-plugin-canary-deployments.svg)](https://www.npmjs.com/package/serverless-plugin-canary-deployments)
 [![npm version](https://badge.fury.io/js/serverless-plugin-canary-deployments.svg)](https://badge.fury.io/js/serverless-plugin-canary-deployments)
 
 ## Estado del mantenimiento
