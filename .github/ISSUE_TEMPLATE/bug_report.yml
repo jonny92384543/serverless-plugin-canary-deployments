@@ -1,67 +1,67 @@
-name: Reporte de error (Bug report)
-description: Reporta un error en serverless-plugin-canary-deployments
+name: Bug report
+description: Report a bug in serverless-plugin-canary-deployments
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Gracias por reportar un error. Completa todos los campos para poder reproducirlo.
+        Thanks for reporting a bug. Please fill out all fields so we can reproduce it.
   - type: input
     id: plugin_version
     attributes:
-      label: Versión del plugin
-      description: Versión de serverless-plugin-canary-deployments instalada
-      placeholder: "ej. 0.8.0"
+      label: Plugin version
+      description: Installed version of serverless-plugin-canary-deployments
+      placeholder: "e.g. 0.8.0"
     validations:
       required: true
   - type: input
     id: serverless_version
     attributes:
-      label: Versión de Serverless Framework
-      description: Salida de `serverless --version`
-      placeholder: "ej. 4.x.x o 3.38.0"
+      label: Serverless Framework version
+      description: Output of `serverless --version`
+      placeholder: "e.g. 4.x.x or 3.38.0"
     validations:
       required: true
   - type: input
     id: node_version
     attributes:
-      label: Versión de Node.js
-      description: Salida de `node -v`
-      placeholder: "ej. v20.11.0"
+      label: Node.js version
+      description: Output of `node -v`
+      placeholder: "e.g. v20.11.0"
     validations:
       required: true
   - type: input
     id: aws_provider_version
     attributes:
-      label: Versión del proveedor AWS / SDK
-      description: Versión de `aws-sdk` o `@aws-sdk/*` y runtime de Lambda configurado
-      placeholder: "ej. nodejs20.x / aws-sdk v3"
+      label: AWS provider / SDK version
+      description: Version of `aws-sdk` or `@aws-sdk/*` and configured Lambda runtime
+      placeholder: "e.g. nodejs20.x / aws-sdk v3"
     validations:
       required: true
   - type: textarea
     id: steps_to_reproduce
     attributes:
-      label: Pasos para reproducir
-      description: Describe los pasos exactos y añade el fragmento relevante de `serverless.yml` (sin credenciales).
+      label: Steps to reproduce
+      description: Describe the exact steps and include the relevant `serverless.yml` snippet (without credentials).
       placeholder: |
-        1. Configurar deploymentSettings en serverless.yml...
-        2. Ejecutar `serverless deploy`...
-        3. Observar el error...
+        1. Configure deploymentSettings in serverless.yml...
+        2. Run `serverless deploy`...
+        3. Observe the error...
     validations:
       required: true
   - type: textarea
     id: expected_behavior
     attributes:
-      label: Comportamiento esperado
-      description: Qué esperabas que ocurriera.
+      label: Expected behavior
+      description: What you expected to happen.
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
-      label: Logs / salida de error
-      description: Pega los logs completos de Serverless / CloudFormation / CodeDeploy (elimina cualquier secreto o ARN sensible).
+      label: Logs / error output
+      description: Paste the full Serverless / CloudFormation / CodeDeploy logs (remove any secrets or sensitive ARNs).
       render: shell
     validations:
       required: true
