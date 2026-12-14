@@ -1,4 +1,13 @@
+> **Aviso de mantenimiento:** Este repositorio es una continuación mantenida del proyecto original [`davidgf/serverless-plugin-canary-deployments`](https://github.com/davidgf/serverless-plugin-canary-deployments) para el paquete npm [`serverless-plugin-canary-deployments`](https://www.npmjs.com/package/serverless-plugin-canary-deployments).
+
+[![npm downloads](https://img.shields.io/npm/dw/serverless-plugin-canary-deployments.svg)](https://www.npmjs.com/package/serverless-plugin-canary-deployments)
 [![npm version](https://badge.fury.io/js/serverless-plugin-canary-deployments.svg)](https://badge.fury.io/js/serverless-plugin-canary-deployments)
+
+## Estado del mantenimiento
+
+Este repositorio mantiene activamente la compatibilidad con **Serverless Framework v4** y el soporte para las integraciones existentes con AWS Lambda y AWS CodeDeploy. Las incidencias, reportes de errores y propuestas de mejora se atienden en el [tracker de issues de este repositorio](https://github.com/jonny92384543/serverless-plugin-canary-deployments/issues). Consulta [MAINTENANCE.md](./MAINTENANCE.md) para ver el detalle de alcance y versión publicada.
+
+---
 
 # Serverless Plugin Canary Deployments
 
