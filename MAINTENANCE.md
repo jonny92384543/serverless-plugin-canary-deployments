@@ -1,21 +1,21 @@
-# Estado del mantenimiento (`serverless-plugin-canary-deployments`)
+# Maintenance Status (`serverless-plugin-canary-deployments`)
 
-## Estado actual
+## Current Status
 
-- **Última versión publicada en npm:** `0.8.0` (11 de abril de 2022).
-- **Estado del repositorio original (upstream):** [`davidgf/serverless-plugin-canary-deployments`](https://github.com/davidgf/serverless-plugin-canary-deployments) está dormido y sin releases desde el 11 de abril de 2022.
-- **Continuidad y compatibilidad:** Este repositorio mantiene el historial completo de commits y etiquetas del original, y conserva el nombre del paquete (`serverless-plugin-canary-deployments`, sin cambios de scope ni de nombre) para mantener la compatibilidad de los *imports* existentes.
-- **Atención de incidencias:** Las incidencias se atienden exclusivamente en [este tracker](https://github.com/jonny92384543/serverless-plugin-canary-deployments/issues) con el mejor esfuerzo disponible y **sin SLA**.
+- **Latest published version on npm:** `0.8.0` (April 11, 2022) — ~42k weekly downloads.
+- **Upstream status:** [`davidgf/serverless-plugin-canary-deployments`](https://github.com/davidgf/serverless-plugin-canary-deployments) is dormant with no releases since April 11, 2022.
+- **Continuity and compatibility:** This repository preserves the full commit history and tags from upstream, and keeps the original package name (`serverless-plugin-canary-deployments`, with no scope or rename) so existing imports continue to work.
+- **Issue handling:** Issues are handled exclusively in [this tracker](https://github.com/jonny92384543/serverless-plugin-canary-deployments/issues) on a best-effort basis, with **no SLA**.
 
-## Qué SÍ se mantiene
+## What IS Maintained
 
-- **Correcciones de bugs** en la funcionalidad existente del plugin.
-- **Compatibilidad con Serverless Framework v4** *(estado actual: pendiente de verificar, sin cambios de código aún)*.
-- **Actualizaciones de dependencias** necesarias para estabilidad y seguridad.
-- **Documentación** de uso, compatibilidad y soporte.
+- **Bug fixes** for existing plugin functionality.
+- **Serverless Framework v4 compatibility** *(current status: pending verification, no code changes yet)*.
+- **Dependency updates** required for stability and security.
+- **Documentation** covering usage, compatibility, and support.
 
-## Qué NO se mantiene
+## What Is NOT Maintained
 
-- **Nuevas features grandes** fuera del alcance actual del plugin.
-- **Soporte para versiones de Serverless Framework anteriores a v3**.
-- **Cambios de API pública** o cambios incompatibles en `deploymentSettings`.
+- **Large new features** beyond the current scope of the plugin.
+- **Support for Serverless Framework versions older than v3**.
+- **Public API changes** or breaking changes to `deploymentSettings`.
