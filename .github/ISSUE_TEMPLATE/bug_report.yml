@@ -1,0 +1,67 @@
+name: Reporte de error (Bug report)
+description: Reporta un error en serverless-plugin-canary-deployments
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar un error. Completa todos los campos para poder reproducirlo.
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Versión del plugin
+      description: Versión de serverless-plugin-canary-deployments instalada
+      placeholder: "ej. 0.8.0"
+    validations:
+      required: true
+  - type: input
+    id: serverless_version
+    attributes:
+      label: Versión de Serverless Framework
+      description: Salida de `serverless --version`
+      placeholder: "ej. 4.x.x o 3.38.0"
+    validations:
+      required: true
+  - type: input
+    id: node_version
+    attributes:
+      label: Versión de Node.js
+      description: Salida de `node -v`
+      placeholder: "ej. v20.11.0"
+    validations:
+      required: true
+  - type: input
+    id: aws_provider_version
+    attributes:
+      label: Versión del proveedor AWS / SDK
+      description: Versión de `aws-sdk` o `@aws-sdk/*` y runtime de Lambda configurado
+      placeholder: "ej. nodejs20.x / aws-sdk v3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: Pasos para reproducir
+      description: Describe los pasos exactos y añade el fragmento relevante de `serverless.yml` (sin credenciales).
+      placeholder: |
+        1. Configurar deploymentSettings en serverless.yml...
+        2. Ejecutar `serverless deploy`...
+        3. Observar el error...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Comportamiento esperado
+      description: Qué esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / salida de error
+      description: Pega los logs completos de Serverless / CloudFormation / CodeDeploy (elimina cualquier secreto o ARN sensible).
+      render: shell
+    validations:
+      required: true
