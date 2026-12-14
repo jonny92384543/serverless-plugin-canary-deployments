@@ -1,21 +1,21 @@
-# Política de seguridad (`SECURITY.md`)
+# Security Policy (`SECURITY.md`)
 
-## Versiones soportadas
+## Supported Versions
 
-| Versión | Estado de soporte |
+| Version | Support Status |
 | --- | --- |
-| `0.8.x` | Soportada |
-| `< 0.8.0` | No soportada |
+| `0.8.x` | Supported |
+| `< 0.8.0` | Unsupported |
 
-**Aviso:** No se publican ni se aplican parches de seguridad para versiones anteriores a `0.8.0`.
+**Notice:** Security patches are not issued or backported for versions prior to `0.8.0`.
 
-## Cómo reportar una vulnerabilidad
+## Reporting a Vulnerability
 
-**No publiques detalles de vulnerabilidades en issues públicos.**
+**Do not disclose vulnerability details in public issues.**
 
-Puedes reportar una vulnerabilidad por cualquiera de estas dos vías:
+You can report a vulnerability through either of these two channels:
 
-1. **Issue privado / aviso de seguridad en GitHub:** Abre un reporte privado en la pestaña **Security -> Advisories -> Report a vulnerability** de este repositorio (`jonny92384543/serverless-plugin-canary-deployments`).
-2. **Correo electrónico:** Envía los detalles de reproducción, impacto y versión afectada a `comojohn089@gmail.com`.
+1. **Private GitHub security advisory:** Open a private report under **Security -> Advisories -> Report a vulnerability** in this repository (`jonny92384543/serverless-plugin-canary-deployments`).
+2. **Email:** Send reproduction steps, impact details, and affected version to `comojohn089@gmail.com`.
 
-Se acusará recibo con el mejor esfuerzo posible para evaluar y corregir el problema en la rama soportada (`0.8.x`).
+Reports are reviewed on a best-effort basis to evaluate and patch the supported `0.8.x` line.
